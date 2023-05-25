@@ -18,10 +18,20 @@ Según ejecutamos el programa nos sale el primer menú que mencionamos anteriorm
 
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto1.png)
 
-**0.Escaneo del fichero**
+**1.Buscar datos**
 
-![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto2.png)
+![](https:/github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto2.png)
 
 En la primera opción podemos consultar los datos del fichero que elijas. Hemos hecho un bucle para imprimir cada uno de los datos del vector estructura.
 La segunda opción podemos buscar los parámetros de la fuente que introducimos por el teclado del barrio elegido (hay que introducir la fuente como Fuente_(nº)).
 Y por último, podemos volver a menú.
+
+**2.Comparar datos**
+
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto3.png)
+
+En cada uno  de los parámetros podemos elegir:
+
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto4.png)
+
+La primera nos indica el pH más alto del barrio elegido, la segunda opción igual pero con el mínimo y la tercera el recorrido (valor máximo - valor mínimo). La cuarta y la quinta nos ofrece versatilidad a la hora de comparar datos pudiendo comprar tanto del mismo barrio como de distinto. Indicando el valor de que fuente es superior. La fuente se introduce con el mismo formato que introduce datos.
