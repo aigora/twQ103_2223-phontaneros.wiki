@@ -16,3 +16,4 @@ Lo primero que hace nuestro programa es leer los ficheros, que son los archivos 
 Para ello hemos creado un struct con cada uno de los parámetros y hemos declarado tres vectores estructura, uno para cada barrio. 
 Según ejecutamos el programa nos sale el primer menú que mencionamos anteriormente, con los bloques principales:
 
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto1.png)
