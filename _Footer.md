@@ -10,7 +10,7 @@ Hemos organizado nuestro software en distintos bloques:
 * En la ultima opción, estadísticas te muestra las opciones: potabilidad, media, moda o desviación típica, cada una de las funciones te indica los datos obtenidos del barrio elegido.
 
 **0.Escaneo del fichero**
-***
+**
 Lo primero que hace nuestro programa es leer los ficheros, que son los archivos .txt adjuntos, contienen los datos de todas las fuentes del barrio: pH, conductividad, turbidez y coliformes. 
 Para ello hemos creado un struct con cada uno de los parámetros y hemos declarado tres vectores estructura, uno para cada barrio. 
 Según ejecutamos el programa nos sale el primer menú que mencionamos anteriormente, con los bloques principales:
