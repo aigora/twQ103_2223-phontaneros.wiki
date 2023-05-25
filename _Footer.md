@@ -5,7 +5,7 @@ Hemos organizado nuestro software en distintos bloques:
 
 * En la segunda opción, comparar datos; te da a elegir entre pH, conductividad, turbidez y coliformes, permite calcular el máximo, mínimo, recorrido, comparar los datos entre 2 fuentes de un mismo barrio o de barrios diferentes.
 
-*En la tercera opción, ordenar datos; primero el usuario elegirá el barrio y el dato que quiere ordenar, posteriormente te dará la opción de ordenar los datos de menor a mayor o de mayor a menor.
+* En la tercera opción, ordenar datos; primero el usuario elegirá el barrio y el dato que quiere ordenar, posteriormente te dará la opción de ordenar los datos de menor a mayor o de mayor a menor.
 
 * En la ultima opción, estadísticas te muestra las opciones: potabilidad, media, moda o desviación típica, cada una de las funciones te indica los datos obtenidos del barrio elegido.
 
