@@ -45,4 +45,4 @@ Primero te sale que elijas el barrio, a continuación el parámetro. La opción 
 
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto%206.png)
 
-![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto7.png)
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto 7.png)
