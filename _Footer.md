@@ -36,3 +36,11 @@ En cada uno  de los parámetros podemos elegir:
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto4.png)
 
 La primera nos indica el pH más alto del barrio elegido, la segunda opción igual pero con el mínimo y la tercera el recorrido (valor máximo - valor mínimo). La cuarta y la quinta nos ofrece versatilidad a la hora de comparar datos pudiendo comprar tanto del mismo barrio como de distinto. Indicando el valor de que fuente es superior. La fuente se introduce con el mismo formato que introduce datos.
+
+## **3.Ordenar datos**
+
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto%205.png)
+
+Primero te sale que elijas el barrio, a continuación el parámetro. La opción de coliformes no aparece debido a que como solo puede obtener valor de 0, 1 y 2, no sería práctica esta opción.
+
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto%206.png)
