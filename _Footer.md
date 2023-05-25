@@ -44,3 +44,5 @@ La primera nos indica el pH más alto del barrio elegido, la segunda opción igu
 Primero te sale que elijas el barrio, a continuación el parámetro. La opción de coliformes no aparece debido a que como solo puede obtener valor de 0, 1 y 2, no sería práctica esta opción.
 
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto%206.png)
+
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto7.png)
