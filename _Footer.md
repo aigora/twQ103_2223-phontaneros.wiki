@@ -19,8 +19,7 @@ Según ejecutamos el programa nos sale el primer menú que mencionamos anteriorm
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto1.png)
 
 ## **1.Buscar datos**
-![](https:/github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto2.png)
-
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto2.png)
 En la primera opción podemos consultar los datos del fichero que elijas. Hemos hecho un bucle para imprimir cada uno de los datos del vector estructura.
 La segunda opción podemos buscar los parámetros de la fuente que introducimos por el teclado del barrio elegido (hay que introducir la fuente como Fuente_(nº)).
 Y por último, podemos volver a menú.
