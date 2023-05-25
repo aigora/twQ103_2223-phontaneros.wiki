@@ -10,7 +10,7 @@ Hemos organizado nuestro software en distintos bloques:
 * En la ultima opción, estadísticas te muestra las opciones: potabilidad, media, moda o desviación típica, cada una de las funciones te indica los datos obtenidos del barrio elegido.
 ***
 
-**0.Escaneo del fichero**
+## **0.Escaneo del fichero**
 
 Lo primero que hace nuestro programa es leer los ficheros, que son los archivos .txt adjuntos, contienen los datos de todas las fuentes del barrio: pH, conductividad, turbidez y coliformes. 
 Para ello hemos creado un struct con cada uno de los parámetros y hemos declarado tres vectores estructura, uno para cada barrio. 
@@ -25,7 +25,7 @@ En la primera opción podemos consultar los datos del fichero que elijas. Hemos 
 La segunda opción podemos buscar los parámetros de la fuente que introducimos por el teclado del barrio elegido (hay que introducir la fuente como Fuente_(nº)).
 Y por último, podemos volver a menú.
 
-**2.Comparar datos**
+## **2.Comparar datos**
 
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto3.png)
 
