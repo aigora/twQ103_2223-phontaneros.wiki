@@ -18,6 +18,8 @@ Según ejecutamos el programa nos sale el primer menú que mencionamos anteriorm
 
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto1.png)
 
+Para elegir que quieres ver por pantalla, hemos utilizado switch-case.
+
 ## **1.Buscar datos**
 ![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto2.png)
 
