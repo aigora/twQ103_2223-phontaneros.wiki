@@ -47,6 +47,6 @@ Primero te sale que elijas el barrio, a continuación el parámetro. La opción 
 
 Aun así encontramos la opción del pH, conductividad y turbidez.
 
-![](https://1drv.ms/i/s!AgBz07_Tcsl0nWpbTcC0RSR8EldS?e=qx8114)
+![](https://github.com/aigora/twQ103_2223-phontaneros/blob/master/Fotos%20wiki/Foto7.png)
 
 Al seleccionar una de las opciones anteriores el programa te da a elegir como mostrar los datos, de mayor a menor o de menor a mayor, cuando se ejecuta el programa te mostrará un fichero del dato de la forma elegida.
